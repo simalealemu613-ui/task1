@@ -1,0 +1,42 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+class ArrayExample {
+   ArrayExample() {
+   }
+
+   public static void main(String[] var0) {
+      int[] var1 = new int[5];
+      var1[2] = 7;
+      System.out.print("arr: ");
+
+      for(int var2 = 0; var2 < var1.length; ++var2) {
+         System.out.print(var1[var2] + " ");
+      }
+
+      System.out.print("\narr2: ");
+      int[] var9 = new int[]{4, 8, 9, 6, 7, 5, 1, 7};
+
+      for(int var6 : var9) {
+         System.out.print(var6 + " ");
+      }
+
+      System.out.print("\narr3: ");
+      float[] var10 = new float[5];
+      var10[4] = 3.0F;
+
+      for(float var7 : var10) {
+         System.out.print(var7 + " ");
+      }
+
+      System.out.print("\narr[2]: ");
+      System.out.print(var9[2]);
+      int[] var12 = new int[8];
+      System.arraycopy(var9, 0, var12, 0, 4);
+      System.out.print("\narr4: ");
+
+      for(int var8 : var12) {
+         System.out.print(var8 + " ");
+      }
+
+      System.out.println();
+   }
+}
